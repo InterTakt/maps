@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "kartenformat": 2,
+  "veroeffentlicht": true,
+  "pakete": [],
+  "laender": [
+    {
+      "land": "AT",
+      "kontinent": "EU",
+      "repo": "maps-europe",
+      "ref": "b17875ac0ecf1eb4967a0b412b0403ac375ae811",
+      "path": "laender/AT/manifest-v2.json",
+      "sha256": "fa2f17b3790ad55d3ad8608cfb78594f0fb5b9d9975883c28776faa32ca8a6cb",
+      "bytes": 252428,
+      "datenBytes": 585227504,
+      "anzahl": 245,
+      "bbox": [
+        9.6,
+        46.44,
+        17.1,
+        48.96
+      ],
+      "abdeckung": "teilweise"
+    }
+  ]
+}
