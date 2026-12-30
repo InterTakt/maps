@@ -12,4 +12,4 @@ Die auf OpenStreetMap-Daten beruhenden Kartendaten unterliegen der [Open Databas
 
 ## Veröffentlichungen
 
-Die Kartenverteilung befindet sich im Aufbau; aktuell sind hier noch keine Kartenpakete veröffentlicht.
+Der [Kartenkatalog v2](manifest-v2.json) enthält aktuell den verifizierten österreichischen OSM-Snapshot vom 29.12.2026: 245 verlustfrei komprimierte Kartenpakete (585.227.504 Byte), [veröffentlicht in maps-europe](https://github.com/InterTakt/maps-europe/releases/tag/karten-2026-12-29-at-merged-compact-01). Die Abdeckung der österreichischen Landesgrenze ist noch teilweise; nicht vollständig abgedeckte Quellrechtecke werden nicht als verfügbar angeboten. Der Katalog verweist auf einen festgeschriebenen, per SHA-256 geprüften Landesmanifest-Stand.
