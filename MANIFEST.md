@@ -17,3 +17,9 @@ Der Client sucht künftig bei fehlender lokaler Abdeckung nach `manifest-v1.json
 ## Länder und Weltindex
 
 Die erste Fassung unterstützt die Auswahl vorhandener Länder, Kontinente und aller verfügbaren Pakete. Teilabdeckung wird ausdrücklich gekennzeichnet. Bei großen Beständen wird dieses Repository zum Weltindex mit verifizierten Unterkatalogen für Kontinente und Länder erweitert; große Binärdateien gehören in einzelne Releases, nicht in den Git-Verlauf. Die tatsächlich vollständige Landesabdeckung muss vor einer entsprechenden Kennzeichnung geografisch geprüft sein.
+
+### Hierarchischer Weltindex (v1)
+
+`laender` ist optional im globalen Manifest. Jeder veröffentlichte Ländereintrag enthält ISO-`land`, `kontinent`, das passende `repo` (z. B. `maps-europe`), `ref` (exakter 40-stelliger Commit-SHA), `path` (`laender/AT/manifest-v1.json`), `sha256` und `bytes` des Länderkatalogs, `datenBytes`, `anzahl`, geografische `bbox` sowie `abdeckung` (`teilweise` oder `vollstaendig`). Der Client lädt die verifizierten Unterkataloge nur nach Auswahl bzw. für relevante geografische Gebiete und speichert sie offline. Ein Länderindex enthält `version`, `kartenformat`, `veroeffentlicht`, `pakete` und die vorstehenden Paketmetadaten. Bei sehr großen Ländern werden später Regionalunterkataloge erforderlich.
+
+Die GitHub-Release-Dateien werden pro Kontinent veröffentlicht. Die Aktivierung des Weltindex erfolgt erst nach bestätigter Existenz und Prüfsumme sämtlicher referenzierter Release-Assets. Der Spielquellcode bleibt privat.
