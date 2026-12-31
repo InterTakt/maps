@@ -288,6 +288,25 @@
         48.42
       ],
       "abdeckung": "teilweise"
+    },
+    {
+      "land": "SK",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "86864953d1b58b5fadac02b3e7c0ab0d14155a80",
+      "path": "laender/SK/manifest-v3.json",
+      "sha256": "e99a888dcce5ea4824a281cc1db486e748d7e70f2fe5d7a46e151c7f38abf887",
+      "bytes": 161305,
+      "datenBytes": 260137399,
+      "anzahl": 147,
+      "bbox": [
+        16.9,
+        47.76,
+        22.5,
+        49.56
+      ],
+      "abdeckung": "teilweise"
     }
   ]
 }
