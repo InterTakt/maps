@@ -41,6 +41,44 @@
         48.96
       ],
       "abdeckung": "teilweise"
+    },
+    {
+      "land": "LI",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "d0f8739c4cc326908ae2894255a2c22c4f0eb072",
+      "path": "laender/LI/manifest-v3.json",
+      "sha256": "cd727110ade608457e098d78084f60fb10c115822fed62f5a55cc9e840359431",
+      "bytes": 7946,
+      "datenBytes": 1729935,
+      "anzahl": 7,
+      "bbox": [
+        9.5,
+        47.06,
+        9.62,
+        47.24
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "SI",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "952f21edd08218136fba716e2999ebaa6057866e",
+      "path": "laender/SI/manifest-v3.json",
+      "sha256": "bf02372baad99bc52c017ed633e7d4095a33883e5a7d9e0399caea45a91e2c06",
+      "bytes": 80084,
+      "datenBytes": 206921505,
+      "anzahl": 73,
+      "bbox": [
+        13.5,
+        45.48,
+        16.4,
+        46.86
+      ],
+      "abdeckung": "teilweise"
     }
   ]
 }
