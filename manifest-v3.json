@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "kartenformat": 3,
+  "veroeffentlicht": true,
+  "pakete": [],
+  "laender": [
+    {
+      "land": "AT",
+      "kontinent": "EU",
+      "repo": "maps-europe",
+      "ref": "b17875ac0ecf1eb4967a0b412b0403ac375ae811",
+      "path": "laender/AT/manifest-v2.json",
+      "sha256": "fa2f17b3790ad55d3ad8608cfb78594f0fb5b9d9975883c28776faa32ca8a6cb",
+      "bytes": 252428,
+      "datenBytes": 585227504,
+      "anzahl": 245,
+      "bbox": [
+        9.6,
+        46.44,
+        17.1,
+        48.96
+      ],
+      "abdeckung": "teilweise",
+      "historisch": true
+    },
+    {
+      "land": "AT",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "4766a6460c3d92d0fbf08951b6f4dddf21aa3823",
+      "path": "laender/AT/manifest-v3.json",
+      "sha256": "9356829900476272809b2031c704f92c84da49a8e04d3200563db26b61e45706",
+      "bytes": 265708,
+      "datenBytes": 587424331,
+      "anzahl": 245,
+      "bbox": [
+        9.6,
+        46.44,
+        17.1,
+        48.96
+      ],
+      "abdeckung": "teilweise"
+    }
+  ]
+}
