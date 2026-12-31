@@ -79,6 +79,82 @@
         46.86
       ],
       "abdeckung": "teilweise"
+    },
+    {
+      "land": "LU",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "3dfcb8a7b4d35dcc764e7414a0d8287a286e11ba",
+      "path": "laender/LU/manifest-v3.json",
+      "sha256": "a6889bbc31af5eed7ca7413bacd8b9f1344ac06079220de019622d278e60f03b",
+      "bytes": 17209,
+      "datenBytes": 26119440,
+      "anzahl": 15,
+      "bbox": [
+        5.76,
+        49.5,
+        6.48,
+        50.13
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "ME",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "0074e9292710ee61ba0576cfc4051c93cd0265e3",
+      "path": "laender/ME/manifest-v3.json",
+      "sha256": "e220b928289fb583cd09badad2623ff8f6817e731b07d7c541ed883617023021",
+      "bytes": 56260,
+      "datenBytes": 28009267,
+      "anzahl": 51,
+      "bbox": [
+        18.3,
+        41.7,
+        20.3,
+        43.5
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "MK",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "9aeddab2cd78c495ce8c6bd8441cf3a1c5dc56d3",
+      "path": "laender/MK/manifest-v3.json",
+      "sha256": "fca8eca7bb66283d5c3758308352d3d39d2a9667f3cc92a88e00cfef24b96e6c",
+      "bytes": 80164,
+      "datenBytes": 26042979,
+      "anzahl": 73,
+      "bbox": [
+        20.5,
+        40.86,
+        23,
+        42.3
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "AL",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "4ffd93da616b6bc6ff9a60ed3fba231d5a979396",
+      "path": "laender/AL/manifest-v3.json",
+      "sha256": "5131410dbbd8f695cbe86c7403c3272f12a3e90322f152f23823f20512caa3f7",
+      "bytes": 111007,
+      "datenBytes": 50513945,
+      "anzahl": 102,
+      "bbox": [
+        18.9,
+        39.72,
+        21,
+        42.48
+      ],
+      "abdeckung": "teilweise"
     }
   ]
 }
