@@ -155,6 +155,139 @@
         42.48
       ],
       "abdeckung": "teilweise"
+    },
+    {
+      "land": "EE",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "b96376426d8583554c0a7de59ed7bb49e328d38b",
+      "path": "laender/EE/manifest-v3.json",
+      "sha256": "cd70bfaa8fa1114f51d8acb28af280d016318c7f030aeebaba5d096d839d66da",
+      "bytes": 317212,
+      "datenBytes": 120705160,
+      "anzahl": 294,
+      "bbox": [
+        21,
+        57.54,
+        28.1,
+        59.94
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "LV",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "e229b090d2bc3e976f8fb54e83aeed60ea898528",
+      "path": "laender/LV/manifest-v3.json",
+      "sha256": "8f8da01e6e1baf328af9af0d8cc11934e9e8d9c7ea778d95cc91c042c039cb1e",
+      "bytes": 291727,
+      "datenBytes": 111559587,
+      "anzahl": 270,
+      "bbox": [
+        19.8,
+        55.68,
+        28.2,
+        58.08
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "BA",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "9848810df9a38d8b485ad99478ee0aa7c0971714",
+      "path": "laender/BA/manifest-v3.json",
+      "sha256": "40bebe65815f0b6d4fa3f7f4bed48454a8599b22b74b5bc66397bcb84cacf5b9",
+      "bytes": 234768,
+      "datenBytes": 144043177,
+      "anzahl": 211,
+      "bbox": [
+        15.8,
+        42.6,
+        19.5,
+        45.24
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "HR",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "b0f105b2f5b2eaacf0032e4336d26a9fc40a695a",
+      "path": "laender/HR/manifest-v3.json",
+      "sha256": "c86693cead0edbdfffe43ed7bc22993850f60d4734915880bf712887e4ecfb88",
+      "bytes": 347789,
+      "datenBytes": 149219990,
+      "anzahl": 322,
+      "bbox": [
+        13.1,
+        42.18,
+        19.2,
+        46.5
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "LT",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "5298ac1207a5433546ee1b73b19bef2e8ac2d7fd",
+      "path": "laender/LT/manifest-v3.json",
+      "sha256": "2921c60fe6aabe91e0188ba76fb49e33cc3bc471af153c37bc4dee40cd57bb5c",
+      "bytes": 254977,
+      "datenBytes": 165131463,
+      "anzahl": 233,
+      "bbox": [
+        20.7,
+        53.94,
+        26.7,
+        56.4
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "MT",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "204fd63a1dc9a17b6cd95cafcff2e0db81e30484",
+      "path": "laender/MT/manifest-v3.json",
+      "sha256": "d548dc91608fa2f205581c70f24d7ec5cae866bc65c89d8529616fc5bc9fc062",
+      "bytes": 16709,
+      "datenBytes": 6176100,
+      "anzahl": 15,
+      "bbox": [
+        14,
+        35.58,
+        14.8,
+        36.3
+      ],
+      "abdeckung": "teilweise"
+    },
+    {
+      "land": "MD",
+      "kontinent": "EU",
+      "edition": "surface-mp-v1",
+      "repo": "maps-europe",
+      "ref": "28b08c5b00533ad82df9e9e2b729e1f0925da649",
+      "path": "laender/MD/manifest-v3.json",
+      "sha256": "8a07c75c66955db489a1bb6f5166b35dd3f5fe29a0e3cc8e0e4c13153e5b78ec",
+      "bytes": 115847,
+      "datenBytes": 69247821,
+      "anzahl": 106,
+      "bbox": [
+        26.9,
+        45.54,
+        30,
+        48.42
+      ],
+      "abdeckung": "teilweise"
     }
   ]
 }
